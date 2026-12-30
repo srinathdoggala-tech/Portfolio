@@ -1809,6 +1809,151 @@ export function ReferencePortfolio() {
     paper.addEventListener("click", onPaperBackdrop);
     cleanups.push(() => paper.removeEventListener("click", onPaperBackdrop));
 
+    /* ---------- Live Portrait Blink & Subtle Breathing (#alive) ---------- */
+    const aliveCanvas = $("alive") as HTMLCanvasElement | null;
+    const figureEl = aliveCanvas?.parentElement as HTMLElement | null;
+    if (aliveCanvas && figureEl) {
+      const ag = aliveCanvas.getContext("2d");
+      const BLINK_X = 266;
+      const BLINK_Y = 162;
+      const frames: HTMLImageElement[] = [];
+      let loadedCount = 0;
+      let heroVisible = true;
+      let blinkTimer: number | undefined;
+      let aliveStarted = false;
+      let blinking = false;
+      let startDelayTimer: number | undefined;
+
+      const clearBlink = () => {
+        if (ag) ag.clearRect(0, 0, aliveCanvas.width, aliveCanvas.height);
+      };
+
+      const playSingleBlink = (after?: () => void) => {
+        if (disposed || !ag || loadedCount < 4 || !heroVisible || blinking) {
+          after?.();
+          return;
+        }
+        blinking = true;
+        // Natural human blink sequence (frames 1..4 = 28%, 55%, 80%, 100% closed)
+        const seq: Array<[number, number]> = [
+          [0, 28],
+          [1, 26],
+          [2, 24],
+          [3, 52],
+          [2, 28],
+          [1, 32],
+          [0, 36],
+          [-1, 0],
+        ];
+        let step = 0;
+        const next = () => {
+          if (disposed) {
+            blinking = false;
+            return;
+          }
+          const [idx, wait] = seq[step++];
+          clearBlink();
+          if (idx >= 0 && frames[idx]) {
+            ag.drawImage(frames[idx], BLINK_X, BLINK_Y);
+            blinkTimer = window.setTimeout(next, wait);
+          } else {
+            blinking = false;
+            after?.();
+          }
+        };
+        next();
+      };
+
+      const scheduleNextBlink = () => {
+        if (disposed) return;
+        const delay = 2600 + Math.random() * 2600;
+        blinkTimer = window.setTimeout(() => {
+          const isDouble = Math.random() < 0.24;
+          playSingleBlink(() => {
+            if (isDouble && !disposed) {
+              blinkTimer = window.setTimeout(
+                () => playSingleBlink(scheduleNextBlink),
+                130
+              );
+            } else {
+              scheduleNextBlink();
+            }
+          });
+        }, delay);
+      };
+
+      const startAlive = () => {
+        if (aliveStarted || disposed) return;
+        aliveStarted = true;
+        figureEl.classList.add("alive-ready");
+        // Welcoming first blink shortly after entrance settles
+        blinkTimer = window.setTimeout(
+          () => playSingleBlink(scheduleNextBlink),
+          600
+        );
+      };
+
+      [1, 2, 3, 4].forEach((n, idx) => {
+        const img = new Image();
+        img.src = `/blink/frame-${n}.png`;
+        img.onload = () => {
+          if (disposed) return;
+          loadedCount += 1;
+        };
+        frames[idx] = img;
+      });
+
+      const waitBuilt = window.setInterval(() => {
+        if (personEl.classList.contains("built")) {
+          window.clearInterval(waitBuilt);
+          startDelayTimer = window.setTimeout(() => {
+            if (!disposed) {
+              if (loadedCount === 4) {
+                startAlive();
+              } else {
+                const retry = window.setInterval(() => {
+                  if (disposed) {
+                    window.clearInterval(retry);
+                    return;
+                  }
+                  if (loadedCount === 4) {
+                    window.clearInterval(retry);
+                    startAlive();
+                  }
+                }, 150);
+                cleanups.push(() => window.clearInterval(retry));
+              }
+            }
+          }, 1800);
+        }
+      }, 200);
+
+      const aliveObs = new IntersectionObserver((es) => {
+        heroVisible = es[0].isIntersecting;
+        if (!heroVisible) {
+          blinking = false;
+          clearBlink();
+        }
+      });
+      aliveObs.observe(aliveCanvas);
+
+      // Subtle click-to-blink interaction when clicking near portrait
+      const onPortraitClick = () => {
+        if (aliveStarted && !blinking) playSingleBlink();
+      };
+      figureEl.addEventListener("click", onPortraitClick);
+
+      cleanups.push(() => {
+        window.clearInterval(waitBuilt);
+        if (startDelayTimer !== undefined) window.clearTimeout(startDelayTimer);
+        if (blinkTimer !== undefined) window.clearTimeout(blinkTimer);
+        aliveObs.disconnect();
+        figureEl.classList.remove("alive-ready");
+        figureEl.removeEventListener("click", onPortraitClick);
+        clearBlink();
+      });
+    }
+
     return () => {
       disposed = true;
       rafIds.forEach((id) => cancelAnimationFrame(id));
@@ -1852,6 +1997,12 @@ export function ReferencePortfolio() {
               width={669}
               height={920}
               alt="Srinath Doggala in a navy blazer and white shirt"
+            />
+            <canvas
+              id="alive"
+              width={669}
+              height={920}
+              aria-hidden="true"
             />
           </div>
           <div className="left">
