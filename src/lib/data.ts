@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   tagline: string;
-  category: 'AI / Multi-Agent' | 'Full Stack AI' | 'Computer Vision' | 'Backend Systems';
+  category: 'AI / Multi-Agent' | 'Full Stack AI' | 'Systems / C++' | 'Open Source';
   year: string;
   description: string;
   longDescription: string;
@@ -76,467 +76,427 @@ export interface ProofItem {
 
 export const PERSONAL_INFO = {
   name: "Srinath Doggala",
-  roleTitle: "AI Engineer | Systems & Agentic Workflows",
-  headline: "AI Engineer building reliable AI systems, not just LLM demos.",
-  subheadline: "I build production-oriented AI systems across LLM applications, agentic workflows, RAG, voice AI, and backend infrastructure using Python, FastAPI, React/Next.js, and PostgreSQL.",
-  bio: "Founding AI Full Stack Engineer Intern @ Sreeva AI. Focused on building production-oriented AI systems across LLMs, multi-agent swarms, selective RAG, real-time voice streaming, and asynchronous FastAPI/PostgreSQL backends. B.E. CSE (AI/ML) at Chandigarh University (2023–2027).",
+  roleTitle: "Software & AI Engineer | Full-Stack, Backend, GenAI & Agentic Systems",
+  headline: "Software & AI Engineer building reliable backend APIs, full-stack products, and evaluated AI workflows.",
+  subheadline:
+    "B.E. CSE – AI & ML (expected May 2027) with 7+ months of founding startup experience and 3+ years of part-time freelance delivery via Fiverr (15+ deployed applications across 25+ paid engagements).",
+  bio:
+    "Software and AI engineer (B.E. CSE – AI & ML, expected May 2027) with 7+ months of founding startup experience and 3+ years of part-time freelance delivery via Fiverr (15+ deployed applications across 25+ paid engagements). Focused on Python, C++20, TypeScript, FastAPI, React, PostgreSQL, and agentic/RAG systems — building reliable backend APIs, full-stack products, and evaluated AI workflows. Available for full-time roles and internships starting January 2027.",
   currentRole: "Founding AI Full Stack Engineer Intern @ Sreeva AI",
-  degreeInfo: "B.E. CSE (AI/ML), Chandigarh University · 2027",
+  degreeInfo: "B.E. CSE – AI & ML, Chandigarh University (CGPA: 7.3/10 | Expected May 2027)",
   location: "Hyderabad, India",
+  workMode: "Remote / Open to Relocation",
   phone: "+91-7569656550",
   email: "doggalasrinath@gmail.com",
-  github: "https://github.com/srinathdoggala",
+  github: "https://github.com/srinathdoggala-tech",
   linkedin: "https://www.linkedin.com/in/srinath-doggala-081083286",
-  portfolio: "https://srinathdoggala.tech",
+  portfolio: "https://portfolio-zwtf.vercel.app",
   resumeUrl: "/resume.pdf",
-  availabilityStatus: "Actively Interviewing for AI & Full Stack Roles",
+  availabilityStatus: "Available for full-time roles and internships starting January 2027",
   targetRoles: [
+    "Software Engineer",
     "AI Engineer",
     "Applied AI Engineer",
-    "AI/ML Engineer",
-    "AI Full-Stack Engineer",
-    "Backend Engineer"
+    "Full-Stack Engineer",
+    "Backend Engineer",
   ],
-  targetStatement: "Building production-oriented AI systems involving LLMs, agents, RAG, voice AI, backend infrastructure, and full-stack product engineering."
+  targetStatement:
+    "Building reliable backend APIs, full-stack products, and evaluated agentic/RAG workflows across Python, C++20, TypeScript, FastAPI, React, and PostgreSQL.",
 };
 
 export const QUICK_STATS = [
   {
-    label: "Med. API Latency Reduction",
-    value: "35%",
-    subtext: "Redis Caching + AsyncIO Pipelines",
-    evidence: "Measured on production endpoint request workloads at Sreeva AI"
+    label: "Pytest Tests Passing",
+    value: "300",
+    subtext: "225 FounderReach · 48 Clinical · 27 VoxPilot",
+    evidence: "Automated unit, integration, and reliability test suites across flagship projects",
   },
   {
-    label: "VoxPilot Automated Tests",
-    value: "27",
-    subtext: "Automated Unit & Integration Tests",
-    evidence: "Routing policies, voice streaming, RAG, circuit breakers & safety"
+    label: "Client Apps Deployed",
+    value: "15+",
+    subtext: "Across 25+ Paid Fiverr Engagements",
+    evidence: "3+ years of part-time freelance delivery alongside B.E.",
   },
   {
-    label: "Autonomous Research Swarm",
-    value: "4 Agents",
-    subtext: "Planner, Researcher, Verifier, Writer",
-    evidence: "Real-time web retrieval with automated claim verification"
-  },
-  {
-    label: "Resumes Evaluated",
+    label: "Candidates Processed",
     value: "500+",
-    subtext: "Continuous Load & ATS Scoring",
-    evidence: "Benchmarked parsing stability and vector embedding match consistency"
-  }
+    subtext: "Live AI Hiring Workflow @ Sreeva AI",
+    evidence: "Used daily by recruiters and reviewers on AWS Bedrock + LangGraph",
+  },
+  {
+    label: "C++20 LOB Throughput",
+    value: "2.25M+",
+    subtext: "Inserts/sec (750k+ mixed ops/sec)",
+    evidence: "Single-threaded, non-concurrent benchmark with O(1) average-case lookup",
+  },
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "sreeva-ai",
     company: "Sreeva AI",
-    role: "Founding AI Full Stack Engineer Intern",
+    role: "Founding AI Full Stack Engineer Intern (7+ Months)",
     location: "Remote",
     type: "Internship",
     period: "May 2026 – Present",
-    description: "Engineering production-oriented AI features and backend microservices using Python, FastAPI, React/Next.js, PostgreSQL, and LLM APIs.",
+    description:
+      "Designed, built, and shipped a live full-stack AI hiring workflow and AWS/Kubernetes infrastructure with CI/CD monitoring.",
     bulletPoints: [
-      "Built AI-powered full-stack features using Python, FastAPI, React/Next.js, PostgreSQL, and LLM APIs.",
-      "Designed asynchronous backend workflows, validated REST APIs, and Redis-backed application infrastructure.",
-      "Developed RAG and multi-step LLM workflows using LangChain/LangGraph with deterministic validation and failure handling.",
-      "Reduced API response latency by ~35% through asynchronous processing and Redis caching."
+      "Designed, built, and shipped a live full-stack AI hiring workflow (React/TypeScript, FastAPI, PostgreSQL, LangGraph on AWS Bedrock) used daily by recruiters and reviewers across 500+ candidates, replacing manual triage and iterating directly with stakeholders.",
+      "Provisioned AWS infrastructure with Terraform (EC2, ECS, IAM, networking) and managed Kubernetes/AKS workloads with GitHub Actions CI/CD rollout and rollback checks; monitored live services using CloudWatch and OpenTelemetry.",
     ],
     metrics: [
-      "35% lower API response times via Redis caching & async pipelines",
-      "Robust REST & WebSocket microservices architecture",
-      "Automated CI/CD workflows with Docker & GitHub Actions"
+      "Used daily across 500+ candidates",
+      "Terraform-provisioned AWS (EC2, ECS, IAM, networking)",
+      "Kubernetes/AKS with CloudWatch & OpenTelemetry monitoring",
     ],
     technologies: [
-      "Python", "FastAPI", "React/Next.js", "PostgreSQL", "Redis", "Docker", "GitHub Actions", "REST APIs", "LLM APIs"
-    ]
-  }
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "PostgreSQL",
+      "LangGraph",
+      "AWS Bedrock",
+      "Terraform",
+      "Kubernetes/AKS",
+      "GitHub Actions",
+      "CloudWatch",
+      "OpenTelemetry",
+    ],
+  },
+  {
+    id: "freelance-fiverr",
+    company: "Independent Freelance Developer (via Fiverr)",
+    role: "Part-Time Project-Based Delivery alongside B.E.",
+    location: "Remote",
+    type: "Freelance",
+    period: "May 2023 – Present",
+    description:
+      "Delivered and maintained 15+ deployed client applications across 25+ paid engagements.",
+    bulletPoints: [
+      "Delivered and maintained 15+ deployed client applications across 25+ paid engagements, building AI agents, RAG Q&A assistants, LLM document pipelines, full-stack web apps, and backend APIs with monitoring (CloudWatch, Azure Monitor).",
+      "Integrated third-party tools and webhooks (CRM, spreadsheets, email, Slack, payments) with idempotency, rate-limit-aware retries, auth validation, and structured error logging using Python/FastAPI, PostgreSQL, and Docker.",
+    ],
+    metrics: [
+      "15+ deployed client applications",
+      "25+ paid engagements over 3+ years",
+      "Idempotent, rate-limit-aware webhook & API integrations",
+    ],
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "AI Agents",
+      "RAG",
+      "CloudWatch",
+      "Azure Monitor",
+      "Webhooks",
+    ],
+  },
 ];
 
 export const PROJECTS: Project[] = [
   {
-    id: "voxpilot-ai",
-    title: "VoxPilot AI: Real-Time Voice Agent Platform",
-    tagline: "Real-time voice AI infrastructure with WebSocket audio transport, adaptive model routing, selective RAG, and circuit breakers.",
+    id: "clinical-knowledge-assistant",
+    title: "Clinical Knowledge Assistant – Agentic RAG, Guardrails & Evaluation",
+    tagline:
+      "Containerized multi-service RAG prototype with correlation-ID tracing, 30s circuit breakers, and REVIEW_REQUIRED safety gates.",
     category: "AI / Multi-Agent",
     year: "2026",
-    description: "Engineered a real-time voice AI platform featuring WebSocket audio streaming, provider health monitoring, multi-agent supervision, and RAG knowledge retrieval.",
-    longDescription: "VoxPilot AI addresses the inherent unpredictability of voice agents by combining low-latency WebSocket audio transport with resilient provider abstractions, automated circuit breakers, deterministic risk classification for tool calls, and complete observability telemetry.",
-    problem: "Real-time voice agents fail unpredictably in production due to upstream provider outages, latency jitter, unverified tool executions, and brittle session state.",
-    whatIBuilt: "A full-stack voice AI platform with WebSocket audio transport, STT/LLM/TTS provider abstractions, adaptive multi-agent routing, selective RAG, deterministic tool safety confirmation gates, provider failovers, circuit breakers, session replay, and token/cost telemetry.",
-    evidence: [
-      "27 automated tests passing (routing, voice pipeline, RAG, circuit breakers, safety)",
-      "Provider failure recovery with sub-second circuit breaker failovers",
-      "Deterministic risk-classified tool execution schema",
-      "Session replay and latency/cost telemetry dashboard"
-    ],
-    statusNote: "Frontend live on Vercel. 27/27 automated tests passing in CI. Backend requires cloud API credentials or local Docker runner.",
+    description:
+      "Built a containerized multi-service RAG prototype using FastAPI, PostgreSQL/pgvector, Redis, and MinIO with correlation-ID tracing, 30-second circuit breakers, and REVIEW_REQUIRED safety gates.",
+    longDescription:
+      "Validated with 48 passing Pytest tests, Playwright E2E coverage, and a 30-case synthetic evaluation suite covering relevance, citation grounding, and unsafe-output checks.",
     architecture: {
-      title: "Real-Time Voice Pipeline & Fault-Tolerant Routing",
+      title: "Guarded Multi-Service Agentic RAG Pipeline",
       steps: [
-        { step: "1. WebSocket Audio Transport", detail: "Low-latency bidirectional streaming connecting browser audio to backend voice orchestrator." },
-        { step: "2. Adaptive Model Router & Circuit Breaker", detail: "Monitors upstream provider health and latency; automatically triggers fallback failovers upon errors." },
-        { step: "3. Supervisor Agent & Tool Safety Gates", detail: "Orchestrates intent classification with strict risk classification and approval gates before executing tools." },
-        { step: "4. Selective RAG & Observability Engine", detail: "Contextual vector retrieval, per-request latency & cost telemetry, plus session replay for evaluation." }
-      ]
+        { step: "1. MinIO & pgvector Ingestion", detail: "Stores source artifacts in MinIO and dense vector embeddings in PostgreSQL/pgvector." },
+        { step: "2. Redis Cache & Tracing", detail: "Propagates OpenTelemetry correlation-IDs across routes with Redis caching." },
+        { step: "3. Circuit Breaker & Safety Gate", detail: "30-second circuit breakers and REVIEW_REQUIRED human-review safety gates." },
+        { step: "4. Evaluation Suite", detail: "48 passing Pytest tests, Playwright E2E coverage, and a 30-case synthetic eval suite." },
+      ],
     },
     metrics: [
-      "27 automated tests passing in CI",
-      "Sub-second circuit breaker failover",
-      "Deterministic risk classification for tools"
+      "48 passing Pytest tests",
+      "30-case synthetic evaluation suite",
+      "Playwright E2E coverage & 30s circuit breakers",
     ],
-    challenges: [
-      "Maintaining sub-second voice response latency while routing across third-party LLM providers with variable latency.",
-      "Enforcing deterministic safety guarantees over probabilistic LLM tool-calling outputs."
-    ],
-    solutions: [
-      "Built a provider health monitor with circuit-breaker logic and real-time latency scoring for adaptive routing.",
-      "Designed a strict risk-classification schema with confirmation gates decoupled from the LLM inference path."
-    ],
+    challenges: ["Preventing ungrounded clinical outputs and cascading upstream service failures."],
+    solutions: ["Added REVIEW_REQUIRED safety gates, correlation-ID tracing, and 30-second circuit breakers."],
     features: [
-      "Low-latency WebSocket bidirectional voice streaming",
-      "Adaptive LLM provider routing with automatic circuit breakers",
-      "Multi-agent supervision with specialized sub-agent roles",
-      "Selective RAG workflows for dynamic knowledge retrieval",
-      "Deterministic safety controls and permission gates for tool execution",
-      "Session replay, cost tracking & telemetry dashboard"
+      "PostgreSQL/pgvector semantic retrieval",
+      "MinIO object storage & Redis caching via Docker Compose",
+      "OpenTelemetry correlation-ID tracing",
+      "30-case relevance, citation grounding & unsafe-output evaluation",
     ],
-    technologies: ["Python", "FastAPI", "React.js", "WebSockets", "LLMs", "RAG", "LangChain", "Vector Search", "Docker"],
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL/pgvector",
+      "Redis",
+      "MinIO",
+      "Docker Compose",
+      "OpenTelemetry",
+      "Pytest",
+      "Playwright",
+    ],
+    githubUrl: "https://github.com/srinathdoggala-tech",
+    liveUrl: "https://github.com/srinathdoggala-tech",
+    featured: true,
+  },
+  {
+    id: "founderreach-ai",
+    title: "FounderReach AI – Full-Stack SaaS, Backend APIs & Reliability",
+    tagline:
+      "Full-stack outreach automation platform with idempotency guards, SHA-256 session tokens, and 225/225 passing Pytest tests.",
+    category: "Full Stack AI",
+    year: "2026",
+    description:
+      "Built a full-stack outreach automation platform using React 18/TypeScript and FastAPI with Pydantic API contracts, SHA-256 hashed session tokens, and foreign-key indexing across 5 Alembic schema migrations.",
+    longDescription:
+      "Prevented duplicate actions and hardened API behavior with idempotency_key guards and a CapabilityCatalog defect fix; verified with 225/225 passing Pytest tests.",
+    architecture: {
+      title: "Idempotent SaaS Outreach Engine",
+      steps: [
+        { step: "1. React 18 / TypeScript Client", detail: "Strict typed frontend consuming validated Pydantic API contracts." },
+        { step: "2. FastAPI & Auth Layer", detail: "SHA-256 hashed session tokens and idempotency_key duplicate-action guards." },
+        { step: "3. SQLAlchemy & Alembic", detail: "Foreign-key indexing across 5 managed Alembic schema migrations on SQLite." },
+        { step: "4. Reliability Verification", detail: "225/225 passing Pytest tests covering CapabilityCatalog fix and API edge cases." },
+      ],
+    },
+    metrics: [
+      "225/225 passing Pytest tests",
+      "5 Alembic schema migrations with FK indexing",
+      "SHA-256 hashed session tokens & idempotency_key guards",
+    ],
+    challenges: ["Preventing duplicate outreach actions and tightening schema integrity."],
+    solutions: ["Implemented idempotency_key guards, CapabilityCatalog fix, and comprehensive Pytest coverage."],
+    features: [
+      "Pydantic API contracts",
+      "SHA-256 hashed session tokens",
+      "idempotency_key duplicate-action prevention",
+      "5 Alembic schema migrations",
+    ],
+    technologies: [
+      "React 18",
+      "TypeScript",
+      "FastAPI",
+      "Pydantic",
+      "SQLAlchemy",
+      "Alembic",
+      "SQLite",
+      "Pytest",
+    ],
+    githubUrl: "https://github.com/srinathdoggala-tech",
+    liveUrl: "https://github.com/srinathdoggala-tech",
+    featured: true,
+  },
+  {
+    id: "voxpilot-ai",
+    title: "VoxPilot AI – Real-Time Agent Orchestration & Fault Tolerance",
+    tagline:
+      "FastAPI WebSocket backend for real-time AI tool execution via MCP with session replay, telemetry, and circuit-breaker fallbacks.",
+    category: "AI / Multi-Agent",
+    year: "2026",
+    description:
+      "Built a FastAPI WebSocket backend for real-time AI tool execution through an MCP pipeline covering model selection, schema validation, authorization, and execution.",
+    longDescription:
+      "Implemented PostgreSQL session replay, latency/cost telemetry, timeouts, and circuit-breaker fallbacks; validated with 27 passing Pytest tests.",
+    architecture: {
+      title: "Real-Time MCP Execution Pipeline",
+      steps: [
+        { step: "1. WebSocket Transport", detail: "FastAPI WebSocket backend streaming real-time agent events." },
+        { step: "2. MCP Pipeline", detail: "Model selection, schema validation, authorization, and tool execution." },
+        { step: "3. Fault Tolerance", detail: "Timeouts and circuit-breaker fallbacks protecting upstream failures." },
+        { step: "4. Replay & Telemetry", detail: "PostgreSQL session replay plus per-request latency and cost telemetry." },
+      ],
+    },
+    metrics: [
+      "27 passing Pytest tests",
+      "PostgreSQL session replay",
+      "Latency/cost telemetry & circuit-breaker fallbacks",
+    ],
+    challenges: ["Keeping real-time tool execution safe, observable, and resilient to provider failures."],
+    solutions: ["Enforced schema validation and auth inside the MCP pipeline with timeouts and circuit breakers."],
+    features: [
+      "Real-time WebSocket agent backend",
+      "MCP model selection, schema validation & authorization",
+      "PostgreSQL session replay",
+      "Latency/cost telemetry & circuit-breaker fallbacks",
+    ],
+    technologies: ["FastAPI", "WebSockets", "PostgreSQL", "MCP", "React", "Pytest"],
     githubUrl: "https://github.com/srinathdoggala-tech/voxpilot",
     liveUrl: "https://voxpilot-two.vercel.app/",
-    featured: true
+    featured: true,
   },
   {
-    id: "research-gpt",
-    title: "ResearchGPT: Multi-Agent AI Research Assistant",
-    tagline: "Autonomous 4-agent research pipeline executing concurrent web retrieval, claim verification, and cited synthesis.",
-    category: "AI / Multi-Agent",
-    year: "2025",
-    description: "Designed a multi-agent AI research platform using Python, FastAPI, ReactJS, PostgreSQL, and LangChain with Planner, Researcher, Verifier, and Writer agents.",
-    longDescription: "ResearchGPT eliminates hallucinations and manual web scraping by deploying an orchestrated swarm of 4 autonomous LLM agents. Each agent specializes in a distinct sub-task of the research journey, backed by asynchronous FastAPI pipelines and PostgreSQL state tracking.",
-    problem: "Single-prompt LLMs hallucinate citations and rely on stale training weights, producing unverified reports unfit for serious analysis.",
-    whatIBuilt: "An orchestrated multi-agent research pipeline where Planner breaks queries into targeted hypotheses, Researcher gathers web documents concurrently via Tavily, Verifier cross-references claims against raw sources, and Writer synthesizes cited Markdown/PDF briefs.",
-    evidence: [
-      "4 synchronized agents with isolated JSON schema validation",
-      "15+ REST micro-endpoints supporting asynchronous document processing",
-      "PostgreSQL audit trail storing reasoning steps and verified citations"
-    ],
-    architecture: {
-      title: "Orchestrated Multi-Agent Workflow Engine",
-      steps: [
-        { step: "1. Planner Agent", detail: "Deconstructs complex user queries into structured research sub-questions and search parameters." },
-        { step: "2. Researcher Agent", detail: "Executes concurrent web queries via Tavily API and extracts full text content." },
-        { step: "3. Verifier Agent", detail: "Cross-checks extracted claims against primary sources to systematically eliminate hallucinations." },
-        { step: "4. Writer Agent", detail: "Synthesizes multi-source data into formatted Markdown/PDF reports with verified inline citations." }
-      ]
-    },
-    metrics: [
-      "4 Autonomous AI Agents orchestrated concurrently",
-      "15+ REST endpoints with async processing",
-      "Automated claim verification against source URLs"
-    ],
-    challenges: [
-      "Preventing cascading agent hallucination across multi-step research pipelines.",
-      "Managing asynchronous web search latencies without blocking the API event loop."
-    ],
-    solutions: [
-      "Engineered strict JSON schema outputs and secondary Verifier agent cross-checking.",
-      "Utilized Python asyncio with Tavily API batch calls and Redis state caching."
-    ],
-    features: [
-      "Interactive multi-agent execution visualizer",
-      "Real-time source verification score matrix",
-      "Export research briefs to PDF & Markdown",
-      "PostgreSQL audit trail for agent reasoning steps"
-    ],
-    technologies: ["Python", "FastAPI", "ReactJS", "PostgreSQL", "LangChain", "OpenAI API", "Anthropic Claude API", "Tavily API", "Docker", "GitHub Actions"],
-    githubUrl: "https://github.com/srinathdoggala/ResearchGPT",
-    liveUrl: "https://research-gpt-demo.srinathdoggala.tech",
-    featured: true
-  },
-  {
-    id: "review-gpt",
-    title: "ReviewGPT: AI-Powered Code Review Platform",
-    tagline: "GitHub repository scanner combining AST static analysis, security audits, and Gemini 2.5 Flash refactoring.",
-    category: "Backend Systems",
+    id: "cpp-limit-order-book",
+    title: "High-Performance C++20 Limit Order Book – Systems & DSA",
+    tagline:
+      "Modular C++20 matching engine achieving 2.25M+ inserts/sec and 750k+ mixed ops/sec in single-threaded benchmarks.",
+    category: "Systems / C++",
     year: "2026",
-    description: "Built an AI-powered GitHub repository analysis platform using React, Vite, FastAPI, Python, and Google Gemini 2.5 Flash to perform automated code reviews, security vulnerability audits, and complexity scoring.",
-    longDescription: "ReviewGPT bridges static code analysis and Large Language Models to provide actionable repository health insights before code reaches production. Combining GitHub REST API ingestion, custom AST analyzers, and Gemini 2.5 Flash, it identifies bugs, hardcoded secrets, SQL injection patterns, XSS risks, and cyclomatic complexity hotspots.",
-    problem: "Developers push avoidable security flaws (hardcoded secrets, SQLi, XSS) and high-complexity functions that standard linters miss and code reviews overlook.",
-    whatIBuilt: "An automated repository analysis platform combining Python AST parsing for deterministic cyclomatic complexity and vulnerability patterns with Google Gemini 2.5 Flash for contextual line-level explanations and automated refactoring diffs.",
-    evidence: [
-      "Deterministic AST checks for SQLi, XSS, and hardcoded credential leaks",
-      "Cyclomatic complexity metrics computed per function and file",
-      "FastAPI serverless microservices deployed on Vercel with asynchronous GitHub ingestion"
-    ],
+    description:
+      "Designed a modular C++20 limit order matching engine using O(1) average-case lookup and cancellation data structures, achieving 2.25M+ inserts/sec and 750k+ mixed operations/sec in single-threaded, non-concurrent benchmarks.",
+    longDescription:
+      "Built alongside a standalone MPMC BoundedQueue component and an interactive visualizer for inspecting order matching and queue behavior.",
     architecture: {
-      title: "AST Static Analysis & Gemini Refactoring Pipeline",
+      title: "O(1) Order Matching Engine",
       steps: [
-        { step: "1. GitHub REST API Ingestion", detail: "Scans public GitHub repositories, retrieving multi-branch structures and source file AST representations." },
-        { step: "2. Static Code Analyzer", detail: "Runs AST static checks for cyclomatic complexity, security risks (SQLi, XSS, exposed keys), and boundary bugs." },
-        { step: "3. Gemini 2.5 Flash Engine", detail: "Prompts Google Gemini 2.5 Flash to generate contextual code explanations, quality metrics, and refactoring fixes." },
-        { step: "4. ReviewGPT Dashboard", detail: "Renders real-time repository health score, issue distribution, file complexity metrics, and AI assistant UI." }
-      ]
+        { step: "1. Price-Time Levels", detail: "Modular bid/ask structures optimized for predictable matching flow." },
+        { step: "2. O(1) Lookup & Cancel", detail: "Average-case constant-time lookup and cancellation indexing." },
+        { step: "3. Benchmark Harness", detail: "2.25M+ inserts/sec and 750k+ mixed ops/sec (single-threaded, non-concurrent)." },
+        { step: "4. MPMC Queue & Visualizer", detail: "Standalone MPMC BoundedQueue component plus interactive visualizer." },
+      ],
     },
     metrics: [
-      "Sub-second static AST analysis & complexity scoring pipeline",
-      "5 Core Audit Vectors: Bugs, Security, Performance, Complexity, Quality",
-      "FastAPI serverless microservices deployed on Vercel"
+      "2.25M+ inserts/sec (single-threaded benchmark)",
+      "750k+ mixed operations/sec",
+      "O(1) average-case lookup & cancellation",
     ],
-    challenges: [
-      "Analyzing deeply nested repository file structures efficiently within Vercel serverless function timeouts.",
-      "Filtering static check false positives while ensuring Gemini LLM outputs structured, line-specific remediation guidance."
-    ],
-    solutions: [
-      "Implemented asynchronous GitHub REST API fetching with concurrent FastAPI serverless execution routines.",
-      "Designed rigid Pydantic validation schemas and combined deterministic AST rules with LLM context prompts."
-    ],
+    challenges: ["Sustaining high insert/cancel throughput with clean modular C++20 design."],
+    solutions: ["Used O(1) average-case lookup/cancel indexing and benchmarked workloads systematically."],
     features: [
-      "Public GitHub repository & branch-specific scanner",
-      "Automated Security Audits (SQLi, XSS, hardcoded credentials)",
-      "Cyclomatic & function complexity analysis engine",
-      "Interactive Code Health Dashboard with Overall Repository Score",
-      "AI Refactor Assistant providing line-level code improvements and explanations"
+      "C++20 modular matching engine",
+      "O(1) average-case lookup and cancellation",
+      "Standalone MPMC BoundedQueue",
+      "Interactive visualizer",
     ],
-    technologies: ["React", "Vite", "FastAPI", "Python", "Google Gemini 2.5 Flash", "GitHub REST API", "Tailwind CSS", "Vercel"],
-    githubUrl: "https://github.com/srinathdoggala-tech/AI-Code-Review-Platform",
-    liveUrl: "https://ai-code-review-platform-tbdp.vercel.app",
-    featured: true
+    technologies: ["C++20", "OOP", "O(1) Data Structures", "MPMC BoundedQueue", "Benchmarking"],
+    githubUrl: "https://github.com/srinathdoggala-tech",
+    liveUrl: "https://github.com/srinathdoggala-tech",
+    featured: true,
   },
   {
-    id: "talentlens-ai",
-    title: "TalentLens AI: AI Recruiter & Career Intelligence Platform",
-    tagline: "Enterprise resume intelligence & ATS engine performing deep semantic document evaluation and recruiter simulations.",
-    category: "Full Stack AI",
-    year: "2025",
-    description: "Built a full-stack AI career platform using Next.js, FastAPI, PostgreSQL, and LLMs to parse PDF/DOCX documents, perform ATS match scoring, document analysis, recruiter simulation, and AI-powered career recommendations.",
-    longDescription: "TalentLens AI gives job seekers and recruiters instant, objective analysis of resumes against complex job descriptions. Powered by vector search and LLMs, it parses raw PDF/DOCX layouts into structured JSON telemetry.",
-    problem: "Job seekers lack objective feedback on resume formatting and keyword compatibility against modern semantic ATS engines.",
-    whatIBuilt: "An end-to-end recruitment intelligence system with asynchronous PDF/DOCX layout parsing, vector embedding matching, LLM qualitative scoring, and interactive interview question generation.",
-    evidence: [
-      "500+ resumes benchmarked in continuous stress and parsing tests",
-      "Strict Pydantic/Zod schemas ensuring quantitative score stability",
-      "Sub-3s document parsing and vector matching pipeline"
-    ],
+    id: "dont-be-michael-oss",
+    title: "Don't Be Michael – Security Validation & Agent Evaluation (OSS)",
+    tagline:
+      "Pending open-source pull requests hardening path-boundary validation (PR #522) and adversarial eval suites (PR #528).",
+    category: "Open Source",
+    year: "2026",
+    description:
+      "Pending pull requests (not yet merged): hardened server-side path-boundary security validation (PR #522, Open) and built simulated evaluation suites for duplicate-action prevention and adversarial inputs (PR #528, Draft).",
+    longDescription:
+      "Open-source contributions focused on TypeScript/Node.js security boundaries and repeatable evaluation harnesses for agentic systems.",
+    statusNote: "Pending pull requests (not yet merged): PR #522 (Open) | PR #528 (Draft).",
     architecture: {
-      title: "Document Parsing & Vector Match Telemetry",
+      title: "Security Validation & Adversarial Evals",
       steps: [
-        { step: "1. Ingestion & Extraction", detail: "Asynchronous PDF/DOCX parsing using Python extractors into structured text chunks." },
-        { step: "2. Vector Embedding", detail: "Generating dense vector embeddings for candidate experience vs job requirement matrices." },
-        { step: "3. LLM Scoring Engine", detail: "FastAPI REST service invoking OpenAI/Claude models for qualitative candidate evaluation." },
-        { step: "4. Next.js Dashboard", detail: "Responsive telemetry interface rendering ATS match breakdown and interactive feedback." }
-      ]
+        { step: "1. Path-Boundary Checks (PR #522)", detail: "Hardened server-side path-boundary validation to block escape attempts." },
+        { step: "2. Duplicate-Action Guards (PR #528)", detail: "Simulated eval scenarios verifying idempotent action prevention." },
+        { step: "3. Adversarial Input Suite", detail: "Structured test harnesses probing malformed and hostile inputs." },
+      ],
     },
     metrics: [
-      "500+ resumes benchmarked in continuous stress testing",
-      "Sub-3 second document parsing & ATS scoring pipeline",
-      "PostgreSQL schema optimized for high concurrency candidate lookups"
+      "PR #522 (Open) — Path-boundary security validation",
+      "PR #528 (Draft) — Duplicate-action & adversarial evals",
+      "Pending review (not yet merged)",
     ],
-    challenges: [
-      "Parsing non-standard PDF table layouts and multi-column resume formats accurately.",
-      "Achieving consistent quantitative ATS compatibility scores from probabilistic LLMs."
-    ],
-    solutions: [
-      "Built custom regex + PDF text-chunking extractors combined with LLM structural normalization.",
-      "Designed rigid Zod/Pydantic validation schemas with few-shot calibration prompts."
-    ],
+    challenges: ["Testing path traversal and duplicate-action safety deterministically."],
+    solutions: ["Added strict boundary validation and simulated adversarial evaluation suites."],
     features: [
-      "Instant ATS compatibility percentage meter",
-      "Automated custom interview question generator based on candidate gaps",
-      "Actionable resume optimization recommendations",
-      "Interactive recruiter simulation chat interface"
+      "Server-side path-boundary validation",
+      "Duplicate-action prevention evals",
+      "Adversarial input simulation",
     ],
-    technologies: ["Next.js", "Python", "FastAPI", "PostgreSQL", "Vector Search", "LLMs", "Tailwind CSS", "Redis", "Docker"],
-    githubUrl: "https://github.com/srinathdoggala/TalentLens-AI",
-    liveUrl: "https://talentlens.srinathdoggala.tech",
-    featured: true
+    technologies: ["TypeScript", "Node.js", "Security Validation", "Adversarial Testing", "Git/GitHub"],
+    githubUrl: "https://github.com/srinathdoggala-tech",
+    liveUrl: "https://github.com/srinathdoggala-tech",
+    featured: true,
   },
-  {
-    id: "fruit-veg-recognition",
-    title: "AI-Based Produce Recognition System",
-    tagline: "Edge-optimized computer vision system providing sub-200ms item classification and instant nutritional telemetry.",
-    category: "Computer Vision",
-    year: "2025",
-    description: "Developed an AI-powered computer vision system using MobileNetV2 and Transfer Learning for fruit and vegetable classification integrated with real-time nutritional analysis.",
-    longDescription: "Combines deep learning computer vision with web backend microservices. Users upload or capture image frames of produce items, receiving instant visual classification across 30 categories alongside deep nutritional metrics (calories, carbs, protein, fats, vitamins).",
-    problem: "Edge produce identification requires lightweight model footprints while maintaining high accuracy across varied real-world lighting.",
-    whatIBuilt: "A MobileNetV2 transfer-learning classification pipeline integrated with Django REST APIs and CalorieNinjas macronutrient lookups.",
-    evidence: [
-      "Sub-200ms model inference runtime on web endpoints",
-      "30 produce categories classified with high accuracy",
-      "Live integration with nutritional database APIs"
-    ],
-    architecture: {
-      title: "Inference Engine to Nutritional Data Pipeline",
-      steps: [
-        { step: "1. MobileNetV2 Model", detail: "Transfer learning neural network trained on 30 fresh produce categories." },
-        { step: "2. Django REST API", detail: "High-throughput inference gateway receiving image payloads." },
-        { step: "3. CalorieNinjas Integration", detail: "Automated API call retrieving real-time macronutrient breakdown for top predictions." },
-        { step: "4. React UI Display", detail: "Interactive visual cards rendering macro charts and item confidence scores." }
-      ]
-    },
-    metrics: [
-      "30 Produce categories classified with high accuracy",
-      "Sub-200ms model inference runtime on web endpoints",
-      "Real-time CalorieNinjas API synchronization"
-    ],
-    challenges: [
-      "Optimizing heavy deep learning models for fast web server inference without high latency.",
-      "Handling variations in visual lighting, angles, and item background noise."
-    ],
-    solutions: [
-      "Applied transfer learning with MobileNetV2 architecture and model weight quantization.",
-      "Augmented dataset with brightness, scale, and background transformations during training."
-    ],
-    features: [
-      "Real-time webcam photo scanner",
-      "Macronutrient radar & calorie distribution chart",
-      "High accuracy top-3 prediction probabilities",
-      "Django REST backend API endpoints"
-    ],
-    technologies: ["Python", "TensorFlow", "MobileNetV2", "Django", "ReactJS", "CalorieNinjas API", "Transfer Learning", "REST APIs"],
-    githubUrl: "https://github.com/srinathdoggala/Fruit-Veg-AI-Classifier",
-    liveUrl: "https://fruit-veg-ai.srinathdoggala.tech",
-    featured: true
-  }
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: "AI & Autonomous Systems",
-    iconName: "Cpu",
-    skills: [
-      { name: "Multi-Agent Workflows", level: "Swarm Supervision", tag: "LangChain · LangGraph · Agentic Workflows" },
-      { name: "LLM Orchestration", level: "API Routing", tag: "OpenAI · Claude · Gemini APIs · Fallbacks" },
-      { name: "RAG & Vector Search", level: "Retrieval", tag: "Chunking · Vector Embeddings · Similarity Search" },
-      { name: "Structured Outputs", level: "Deterministic AI", tag: "Pydantic Schemas · Tool Calling · Safety Gates" },
-      { name: "Computer Vision", level: "Edge Models", tag: "MobileNetV2 · TensorFlow · Transfer Learning" },
-      { name: "Observability & Eval", level: "Telemetry", tag: "Session Replay · Cost Tracking · Latency Monitoring" }
-    ]
-  },
-  {
-    title: "Backend & Microservices",
-    iconName: "Server",
-    skills: [
-      { name: "FastAPI", level: "Async APIs", tag: "AsyncIO · WebSockets · REST · Dependency Injection" },
-      { name: "Python", level: "Core Backend", tag: "AsyncIO · Event Loops · Concurrency · Pydantic" },
-      { name: "RESTful API Design", level: "API Contracts", tag: "OpenAPI Specs · Validation · Error Handling" },
-      { name: "WebSockets", level: "Streaming", tag: "Bidirectional Audio Transport · Real-Time Events" },
-      { name: "Django", level: "Framework", tag: "Django REST Framework · ORM · Microservices" },
-      { name: "Asynchronous Tasks", level: "Background Jobs", tag: "Redis Queues · Non-blocking IO · Workers" }
-    ]
-  },
-  {
-    title: "Frontend Engineering",
-    iconName: "Layout",
-    skills: [
-      { name: "ReactJS", level: "Component UI", tag: "Hooks · State Architecture · Performance Profiling" },
-      { name: "Next.js", level: "App Router", tag: "Server/Client Components · SSR · API Routes" },
-      { name: "TypeScript", level: "Type Safety", tag: "Strict Types · Generics · Interface Contracts" },
-      { name: "Tailwind CSS", level: "Styling", tag: "Custom Design Tokens · Responsive Layouts · Dark Mode" },
-      { name: "Framer Motion", level: "Interactions", tag: "Spring Physics · Micro-Animations · Layout Transitions" }
-    ]
-  },
-  {
-    title: "Databases & Storage",
-    iconName: "Database",
-    skills: [
-      { name: "PostgreSQL", level: "Relational DB", tag: "Schema Design · Indexing · ACID Transactions · SQL" },
-      { name: "Redis", level: "In-Memory", tag: "Caching Layers · TTL · Pub/Sub · Session State" },
-      { name: "Vector Databases", level: "Embeddings", tag: "Similarity Search · Cosine Distance · Indexing" },
-      { name: "MongoDB", level: "Document Store", tag: "JSON Documents · Aggregations · Indexing" }
-    ]
-  },
-  {
-    title: "DevOps & Infrastructure",
-    iconName: "Cloud",
-    skills: [
-      { name: "Docker", level: "Containers", tag: "Multi-stage Builds · Docker Compose · Container Isolation" },
-      { name: "GitHub Actions", level: "CI/CD", tag: "Automated Test Suites · Linting · Build Pipelines" },
-      { name: "Vercel", level: "Edge Hosting", tag: "Serverless Deployments · Edge Runtime · Routing" },
-      { name: "Git & Version Control", level: "Collaboration", tag: "Branching Workflows · Code Reviews · Semantic PRs" },
-      { name: "Linux / Bash", level: "System Admin", tag: "Shell Scripting · Process Management · CLI Tooling" }
-    ]
-  },
-  {
-    title: "Core Computer Science",
+    title: "Languages & Core CS",
     iconName: "Code2",
     skills: [
-      { name: "Data Structures & Algorithms", level: "Problem Solving", tag: "Arrays · Trees · Graphs · DP · Complexity" },
-      { name: "Object-Oriented Design", level: "Patterns", tag: "Design Patterns · Separation of Concerns · Clean Code" },
-      { name: "DBMS & Transactions", level: "Database Theory", tag: "ACID · Concurrency Control · Query Planning" },
-      { name: "Operating Systems", level: "Systems", tag: "Processes · Threads · Memory Allocation · Virtualization" }
-    ]
-  }
+      { name: "Python", level: "Core", tag: "FastAPI · Pytest · Pipelines" },
+      { name: "C++20", level: "Systems", tag: "OOP · O(1) Structures · Benchmarking" },
+      { name: "TypeScript & JavaScript", level: "Full-Stack", tag: "React 18 · Node.js · Security" },
+      { name: "SQL", level: "Data", tag: "PostgreSQL · SQLite · Indexing" },
+      { name: "DSA & OOP", level: "Foundations", tag: "Performance Benchmarking" },
+    ],
+  },
+  {
+    title: "AI, GenAI & Agentic Systems",
+    iconName: "Cpu",
+    skills: [
+      { name: "LangGraph", level: "Orchestration", tag: "Stateful AI Workflows" },
+      { name: "RAG Pipelines", level: "Retrieval", tag: "pgvector · Citation Grounding" },
+      { name: "MCP Tool Orchestration", level: "Agents", tag: "Schema Validation · Auth" },
+      { name: "Prompt Engineering & LLM Eval", level: "Quality", tag: "Synthetic Suites · Guardrails" },
+      { name: "AWS Bedrock", level: "Cloud AI", tag: "Production Hiring Workflow" },
+    ],
+  },
+  {
+    title: "Backend, Frontend & Data",
+    iconName: "Server",
+    skills: [
+      { name: "FastAPI & Django REST", level: "APIs", tag: "REST · WebSockets · Pydantic" },
+      { name: "Node.js & React 18", level: "Full-Stack", tag: "TypeScript Clients" },
+      { name: "SQLAlchemy & Alembic", level: "ORM", tag: "Migrations · FK Indexing" },
+      { name: "PostgreSQL, Redis & SQLite", level: "Storage", tag: "pgvector · Caching · Replay" },
+    ],
+  },
+  {
+    title: "Infra, Reliability & Testing",
+    iconName: "Cloud",
+    skills: [
+      { name: "Docker (Compose) & GitHub Actions", level: "CI/CD", tag: "Rollout & Rollback Checks" },
+      { name: "Terraform & Kubernetes/AKS", level: "IaC", tag: "AWS EC2 · ECS · IAM" },
+      { name: "CloudWatch & OpenTelemetry", level: "Observability", tag: "Correlation-ID Tracing" },
+      { name: "Idempotency & Circuit Breakers", level: "Resilience", tag: "Pytest · Playwright E2E" },
+    ],
+  },
 ];
 
 export const ENGINEERING_PROOF: ProofItem[] = [
   {
-    id: "testing",
+    id: "tests-founderreach",
     category: "Automated Testing",
     icon: "CheckCircle2",
-    headline: "27 Automated Tests Passing in VoxPilot",
-    metric: "27/27 Tests",
-    detail: "Comprehensive test harness validating provider routing policies, WebSocket audio transport, selective RAG retrieval, circuit breaker state transitions, and deterministic tool safety gates.",
-    verificationMethod: "Pytest unit & integration test suite executed across mock audio and provider failure streams.",
-    linkText: "View VoxPilot Tests on GitHub",
-    linkUrl: "https://github.com/srinathdoggala-tech/voxpilot"
+    headline: "225/225 Passing Tests in FounderReach AI",
+    metric: "225/225",
+    detail: "Verified idempotency_key guards, CapabilityCatalog fix, SHA-256 session tokens, and 5 Alembic schema migrations.",
+    verificationMethod: "Pytest suite across API contracts, auth, and migration edge cases.",
+    linkText: "Browse GitHub",
+    linkUrl: "https://github.com/srinathdoggala-tech",
   },
   {
-    id: "latency",
-    category: "Performance Rigor",
-    icon: "Zap",
-    headline: "35% Median API Response Reduction",
-    metric: "35% Faster",
-    detail: "Measured optimization at Sreeva AI achieved by refactoring blocking synchronous routes to Python asyncio event loops paired with in-memory Redis caching.",
-    verificationMethod: "Before/after benchmark comparing repeated query latencies on production endpoint traffic.",
-    linkText: "View Sreeva AI Experience",
-    linkUrl: "#experience"
-  },
-  {
-    id: "benchmarks",
-    category: "Document Benchmarking",
-    icon: "FileCheck2",
-    headline: "500+ Resumes Document Evaluation",
-    metric: "500+ Tested",
-    detail: "Stress-tested TalentLens AI document ingestion across varied formatting, multi-column layouts, and ATS keyword extraction under continuous load conditions.",
-    verificationMethod: "Automated batch processing test harness verifying parsing stability and schema adherence.",
-    linkText: "View TalentLens Repository",
-    linkUrl: "https://github.com/srinathdoggala/TalentLens-AI"
-  },
-  {
-    id: "architecture",
-    category: "Reliability & Safety",
+    id: "tests-clinical",
+    category: "RAG Evaluation",
     icon: "ShieldCheck",
-    headline: "Deterministic Guardrails & Circuit Breakers",
-    metric: "Zero Cascades",
-    detail: "Decoupled tool safety confirmation schema preventing unverified actions, combined with health-aware provider fallback routing when LLM APIs degrade.",
-    verificationMethod: "Simulated upstream failure injection with automatic sub-second fallback failover.",
-    linkText: "Explore Interactive Architecture",
-    linkUrl: "#architecture"
+    headline: "48 Pytest + 30-Case Eval Suite",
+    metric: "48 + 30 Evals",
+    detail: "Clinical Knowledge Assistant verified with Playwright E2E, relevance, citation grounding, and unsafe-output checks.",
+    verificationMethod: "Automated Pytest, Playwright E2E, and synthetic evaluation harness.",
+    linkText: "Browse GitHub",
+    linkUrl: "https://github.com/srinathdoggala-tech",
   },
   {
-    id: "deployment",
-    category: "CI/CD & Delivery",
+    id: "tests-voxpilot",
+    category: "Voice & MCP Reliability",
+    icon: "Zap",
+    headline: "27 Passing Tests in VoxPilot AI",
+    metric: "27/27",
+    detail: "Covers MCP model selection, schema validation, auth, timeouts, session replay, and circuit-breaker fallbacks.",
+    verificationMethod: "Pytest automated suite.",
+    linkText: "View VoxPilot on GitHub",
+    linkUrl: "https://github.com/srinathdoggala-tech/voxpilot",
+  },
+  {
+    id: "lob-bench",
+    category: "Performance Benchmarking",
     icon: "Layers",
-    headline: "Dockerized Microservices & CI/CD",
-    metric: "100% CI/CD",
-    detail: "Multi-stage Docker builds paired with automated GitHub Actions workflows for continuous linting, testing, and deployment to Vercel edge networks.",
-    verificationMethod: "Automated GitHub Actions runners on every commit with pull-request status gates.",
-    linkText: "Review ReviewGPT on GitHub",
-    linkUrl: "https://github.com/srinathdoggala-tech/AI-Code-Review-Platform"
+    headline: "2.25M+ inserts/sec in C++20 LOB",
+    metric: "2.25M+/s",
+    detail: "750k+ mixed operations/sec in single-threaded, non-concurrent benchmarks using O(1) lookup/cancellation.",
+    verificationMethod: "Single-threaded benchmark harness.",
+    linkText: "Browse GitHub",
+    linkUrl: "https://github.com/srinathdoggala-tech",
   },
-  {
-    id: "source",
-    category: "Public Repositories",
-    icon: "Code2",
-    headline: "100% Verifiable Open-Source Repositories",
-    metric: "Public Code",
-    detail: "Complete transparency: VoxPilot, ResearchGPT, ReviewGPT, and TalentLens have public GitHub repositories with setup documentation and clean git history.",
-    verificationMethod: "Inspectable source code, architecture diagrams, test fixtures, and environment templates.",
-    linkText: "Browse GitHub Profile",
-    linkUrl: "https://github.com/srinathdoggala"
-  }
 ];
 
 export const CERTIFICATIONS: Certification[] = [
@@ -546,7 +506,7 @@ export const CERTIFICATIONS: Certification[] = [
     issuer: "Google Cloud",
     badgeColor: "from-blue-500 to-red-500",
     skillsCovered: ["Vertex AI", "Google Cloud ML", "Generative AI Solutions"],
-    verifyUrl: "https://cloud.google.com/training"
+    verifyUrl: "https://cloud.google.com/training",
   },
   {
     id: "ibm-gen-ai",
@@ -554,7 +514,7 @@ export const CERTIFICATIONS: Certification[] = [
     issuer: "IBM",
     badgeColor: "from-blue-600 to-indigo-700",
     skillsCovered: ["Foundation Models", "LLM Prompting", "Enterprise GenAI"],
-    verifyUrl: "https://coursera.org/verify/ibm-genai"
+    verifyUrl: "https://coursera.org/verify/ibm-genai",
   },
   {
     id: "duke-ml",
@@ -562,7 +522,7 @@ export const CERTIFICATIONS: Certification[] = [
     issuer: "Duke University",
     badgeColor: "from-blue-700 to-sky-600",
     skillsCovered: ["Supervised Learning", "Regression & Classification", "Neural Nets"],
-    verifyUrl: "https://coursera.org/verify/duke-ml"
+    verifyUrl: "https://coursera.org/verify/duke-ml",
   },
   {
     id: "ucb-sql",
@@ -570,33 +530,30 @@ export const CERTIFICATIONS: Certification[] = [
     issuer: "University of Colorado Boulder",
     badgeColor: "from-amber-500 to-yellow-600",
     skillsCovered: ["Complex Joins", "Subqueries", "Database Schema Optimization"],
-    verifyUrl: "https://coursera.org/verify/ucb-sql"
-  }
+    verifyUrl: "https://coursera.org/verify/ucb-sql",
+  },
 ];
 
 export const EDUCATION: EducationItem[] = [
   {
     id: "chandigarh-university",
     institution: "Chandigarh University",
-    degree: "B.E. Computer Science Engineering (AI/ML)",
+    degree: "B.E. Computer Science Engineering – AI & ML",
     period: "2023 – 2027",
     location: "Punjab, India",
+    score: "CGPA: 7.3/10 | Expected May 2027",
     details: [
-      "Specializing in Artificial Intelligence, Machine Learning, and Distributed Software Systems.",
-      "Core Coursework: Data Structures & Algorithms, Deep Learning, Operating Systems, Database Management Systems, Computer Networks, Software Engineering.",
-      "Active participant in technical coding clubs, hackathons, and AI research projects."
-    ]
+      "CGPA: 7.3/10 | Expected May 2027.",
+      "Specializing in AI & ML, distributed systems, data structures, and backend engineering.",
+    ],
   },
   {
     id: "sr-junior-college",
     institution: "SR Junior College",
-    degree: "Intermediate (MPC: Mathematics, Physics, Chemistry)",
+    degree: "Intermediate (97.5%)",
     period: "2021 – 2023",
     location: "Hanmakonda, India",
-    score: "97.5% Academic Distinction",
-    details: [
-      "Senior Secondary Board Examination: 97.5% aggregate percentage (Academic Distinction).",
-      "Demonstrated analytical excellence in Advanced Mathematics, Physics, and Chemistry."
-    ]
-  }
+    score: "97.5%",
+    details: ["Senior Secondary Intermediate — 97.5%."],
+  },
 ];

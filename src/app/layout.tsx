@@ -1,60 +1,84 @@
-import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Anton, Caveat, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { PERSONAL_INFO } from "@/lib/data";
 
-const inter = Inter({
+const anton = Anton({
   subsets: ["latin"],
-  variable: "--font-sans",
+  weight: "400",
+  variable: "--font-anton",
+  display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const caveat = Caveat({
   subsets: ["latin"],
-  variable: "--font-mono",
+  weight: "700",
+  variable: "--font-caveat",
+  display: "swap",
 });
+
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-instrument-sans",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0a0506",
+};
 
 export const metadata: Metadata = {
-  title: "Srinath Doggala | AI Systems Engineer",
+  title: "Srinath Doggala | Software & AI Engineer",
   description:
-    "Portfolio of Srinath Doggala - Founding AI Full Stack Engineer Intern building reliable AI systems: real-time voice streaming, multi-agent pipelines, FastAPI backends, and full-stack web platforms.",
+    "Software and AI engineer (B.E. CSE – AI & ML, expected May 2027) with 7+ months founding startup experience and 3+ years freelance delivery via Fiverr (15+ deployed apps across 25+ paid engagements).",
   keywords: [
     "Srinath Doggala",
+    "Software Engineer",
     "AI Engineer",
-    "Full Stack Engineer",
-    "Software Engineer Portfolio",
-    "FastAPI Developer",
-    "ReactJS Developer",
-    "Next.js Developer",
-    "LangChain Multi-Agent Systems",
-    "OpenAI Claude APIs",
-    "PostgreSQL Redis Docker",
-    "Chandigarh University AI ML"
+    "Full-Stack Engineer",
+    "Backend Engineer",
+    "GenAI",
+    "Agentic Systems",
+    "Python",
+    "C++20",
+    "TypeScript",
+    "FastAPI",
+    "React 18",
+    "LangGraph",
+    "MCP",
+    "PostgreSQL",
+    "pgvector",
+    "Terraform",
+    "Kubernetes",
+    "AWS Bedrock",
   ],
-  authors: [{ name: "Srinath Doggala", url: "https://srinathdoggala.tech" }],
-  creator: "Srinath Doggala",
+  authors: [{ name: PERSONAL_INFO.name, url: PERSONAL_INFO.portfolio }],
+  creator: PERSONAL_INFO.name,
   openGraph: {
-    title: "Srinath Doggala | AI Engineer & Full Stack Architect",
+    type: "website",
+    title: "Srinath Doggala | Software & AI Engineer",
     description:
-      "Production AI & Full Stack Portfolio: Autonomous Multi-Agent Swarms, FastAPI Asynchronous Microservices, and Next.js platforms.",
-    url: "https://srinathdoggala.tech",
+      "Full-stack, backend, GenAI & agentic systems. 15+ deployed apps, 300 passing Pytest tests, C++20 LOB (2.25M+ inserts/sec).",
+    url: PERSONAL_INFO.portfolio,
     siteName: "Srinath Doggala Portfolio",
     images: [
       {
-        url: "https://srinathdoggala.tech/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Srinath Doggala - AI Engineer & Full Stack Architect",
+        url: `${PERSONAL_INFO.portfolio}/profile.jpg`,
+        width: 1024,
+        height: 1536,
+        alt: "Srinath Doggala in a navy blazer and white shirt",
       },
     ],
     locale: "en_US",
-    type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Srinath Doggala | AI Engineer & Full Stack Architect",
+    title: "Srinath Doggala | Software & AI Engineer",
     description:
-      "Production AI & Full Stack Portfolio: Multi-Agent Systems, FastAPI Backends, Next.js Platforms.",
-    creator: "@srinathdoggala",
+      "Full-stack, backend, GenAI & agentic systems. Python, C++20, TypeScript, FastAPI, React, PostgreSQL, LangGraph, MCP.",
   },
   robots: {
     index: true,
@@ -66,7 +90,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: PERSONAL_INFO.name,
-  jobTitle: "AI Full Stack Engineer Intern",
+  jobTitle: "Software & AI Engineer",
   worksFor: {
     "@type": "Organization",
     name: "Sreeva AI",
@@ -75,21 +99,27 @@ const jsonLd = {
     "@type": "EducationalOrganization",
     name: "Chandigarh University",
   },
-  url: "https://srinathdoggala.tech",
+  url: PERSONAL_INFO.portfolio,
   sameAs: [PERSONAL_INFO.github, PERSONAL_INFO.linkedin],
   knowsAbout: [
-    "Artificial Intelligence",
-    "Multi-Agent Systems",
-    "LangChain",
-    "FastAPI",
     "Python",
-    "ReactJS",
-    "Next.js",
+    "C++20",
+    "TypeScript",
+    "FastAPI",
+    "React 18",
     "PostgreSQL",
-    "Redis",
-    "Docker"
+    "pgvector",
+    "LangGraph",
+    "RAG Pipelines",
+    "MCP Tool Orchestration",
+    "AWS Bedrock",
+    "Terraform",
+    "Kubernetes",
+    "OpenTelemetry",
   ],
 };
+
+const introBootScript = `if (!location.hash) { document.documentElement.classList.add('intro'); setTimeout(function () { document.documentElement.classList.remove('intro'); }, 5000); }`;
 
 export default function RootLayout({
   children,
@@ -97,16 +127,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable} scroll-smooth dark`}>
+    <html
+      lang="en"
+      className={`${anton.variable} ${caveat.variable} ${instrumentSans.variable}`}
+      suppressHydrationWarning
+    >
       <head>
+        <script dangerouslySetInnerHTML={{ __html: introBootScript }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-screen bg-[#030712] text-gray-100 antialiased font-sans">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
