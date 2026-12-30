@@ -31,9 +31,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Srinath Doggala | Software & AI Engineer",
+  title: "Srinath Doggala | Software Engineer — Backend & AI Systems",
   description:
-    "Software and AI engineer (B.E. CSE – AI & ML, expected May 2027) with 7+ months founding startup experience and 3+ years freelance delivery via Fiverr (15+ deployed apps across 25+ paid engagements).",
+    "Software engineer focused on backend APIs and evaluated AI systems. Founding intern at Sreeva AI (500+ candidates), 3+ years Fiverr delivery (15+ deployed apps), graduating May 2027.",
   keywords: [
     "Srinath Doggala",
     "Software Engineer",
@@ -59,9 +59,9 @@ export const metadata: Metadata = {
   creator: PERSONAL_INFO.name,
   openGraph: {
     type: "website",
-    title: "Srinath Doggala | Software & AI Engineer",
+    title: "Srinath Doggala | Software Engineer — Backend & AI Systems",
     description:
-      "Full-stack, backend, GenAI & agentic systems. 15+ deployed apps, 300 passing Pytest tests, C++20 LOB (2.25M+ inserts/sec).",
+      "Backend APIs and evaluated AI systems. Sreeva AI founding intern, 15+ deployed client apps, 300 passing Pytest tests, C++20 Limit Order Book.",
     url: PERSONAL_INFO.portfolio,
     siteName: "Srinath Doggala Portfolio",
     images: [
@@ -76,9 +76,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Srinath Doggala | Software & AI Engineer",
+    title: "Srinath Doggala | Software Engineer — Backend & AI Systems",
     description:
-      "Full-stack, backend, GenAI & agentic systems. Python, C++20, TypeScript, FastAPI, React, PostgreSQL, LangGraph, MCP.",
+      "Backend APIs and evaluated AI systems. Python, C++20, TypeScript, FastAPI, PostgreSQL, LangGraph, MCP.",
   },
   robots: {
     index: true,
