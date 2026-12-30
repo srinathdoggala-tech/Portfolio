@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   tagline: string;
-  category: 'AI / Multi-Agent' | 'Full Stack AI' | 'Systems / C++' | 'Open Source';
+  category: 'AI / Multi-Agent' | 'Full Stack AI' | 'Systems / C++' | 'Open Source' | 'Computer Vision' | 'Backend Systems';
   year: string;
   description: string;
   longDescription: string;
@@ -403,6 +403,158 @@ export const PROJECTS: Project[] = [
     technologies: ["TypeScript", "Node.js", "Security Validation", "Adversarial Testing", "Git/GitHub"],
     githubUrl: "https://github.com/srinathdoggala-tech",
     liveUrl: "https://github.com/srinathdoggala-tech",
+    featured: true,
+  },
+  {
+    id: "research-gpt",
+    title: "ResearchGPT: Multi-Agent AI Research Assistant",
+    tagline:
+      "Autonomous 4-agent research pipeline executing concurrent web retrieval, claim verification, and cited synthesis.",
+    category: "AI / Multi-Agent",
+    year: "2025",
+    description:
+      "Designed a multi-agent AI research platform using Python, FastAPI, ReactJS, PostgreSQL, and LangChain with Planner, Researcher, Verifier, and Writer agents.",
+    longDescription:
+      "Deploys an orchestrated swarm of 4 autonomous LLM agents backed by asynchronous FastAPI pipelines, Tavily web search, and PostgreSQL state tracking.",
+    architecture: {
+      title: "Orchestrated Multi-Agent Workflow Engine",
+      steps: [
+        { step: "1. Planner Agent", detail: "Deconstructs complex queries into structured research sub-questions." },
+        { step: "2. Researcher Agent", detail: "Executes concurrent web queries via Tavily API and extracts full text." },
+        { step: "3. Verifier Agent", detail: "Cross-checks extracted claims against primary sources to reduce hallucinations." },
+        { step: "4. Writer Agent", detail: "Synthesizes Markdown/PDF reports with verified inline citations." },
+      ],
+    },
+    metrics: [
+      "4 Autonomous AI Agents orchestrated concurrently",
+      "15+ REST endpoints with async processing",
+      "Automated claim verification against source URLs",
+    ],
+    challenges: ["Preventing cascading agent hallucination across multi-step pipelines."],
+    solutions: ["Engineered strict JSON schema outputs and secondary Verifier cross-checking."],
+    features: [
+      "Interactive multi-agent execution visualizer",
+      "Real-time source verification score matrix",
+      "Export research briefs to PDF & Markdown",
+      "PostgreSQL audit trail for agent reasoning steps",
+    ],
+    technologies: ["Python", "FastAPI", "ReactJS", "PostgreSQL", "LangChain", "OpenAI API", "Anthropic Claude API", "Tavily API", "Docker"],
+    githubUrl: "https://github.com/srinathdoggala/ResearchGPT",
+    liveUrl: "https://research-gpt-demo.srinathdoggala.tech",
+    featured: true,
+  },
+  {
+    id: "review-gpt",
+    title: "ReviewGPT: AI-Powered Code Review Platform",
+    tagline:
+      "GitHub repository scanner combining AST static analysis, security audits, and Gemini 2.5 Flash refactoring.",
+    category: "Backend Systems",
+    year: "2026",
+    description:
+      "Built an AI-powered GitHub repository analysis platform using React, Vite, FastAPI, Python, and Google Gemini 2.5 Flash for automated code reviews, security vulnerability audits, and complexity scoring.",
+    longDescription:
+      "Combines GitHub REST API ingestion, custom Python AST analyzers, and Gemini 2.5 Flash to identify bugs, hardcoded secrets, SQL injection patterns, XSS risks, and cyclomatic complexity hotspots.",
+    architecture: {
+      title: "AST Static Analysis & Gemini Refactoring Pipeline",
+      steps: [
+        { step: "1. GitHub REST API Ingestion", detail: "Scans public repos and multi-branch source files." },
+        { step: "2. Static Code Analyzer", detail: "Runs AST checks for complexity, SQLi, XSS, and exposed keys." },
+        { step: "3. Gemini 2.5 Flash Engine", detail: "Generates contextual explanations and refactoring fixes." },
+        { step: "4. ReviewGPT Dashboard", detail: "Renders health score, issue distribution, and complexity metrics." },
+      ],
+    },
+    metrics: [
+      "Sub-second static AST analysis & complexity scoring",
+      "5 Core Audit Vectors: Bugs, Security, Performance, Complexity, Quality",
+      "FastAPI serverless microservices deployed on Vercel",
+    ],
+    challenges: ["Filtering static check false positives within serverless timeouts."],
+    solutions: ["Combined async GitHub fetching with Pydantic schemas and deterministic AST rules."],
+    features: [
+      "Public GitHub repository & branch scanner",
+      "Automated Security Audits (SQLi, XSS, hardcoded credentials)",
+      "Cyclomatic & function complexity analysis",
+      "AI Refactor Assistant providing line-level improvements",
+    ],
+    technologies: ["React", "Vite", "FastAPI", "Python", "Google Gemini 2.5 Flash", "GitHub REST API", "Tailwind CSS", "Vercel"],
+    githubUrl: "https://github.com/srinathdoggala-tech/AI-Code-Review-Platform",
+    liveUrl: "https://ai-code-review-platform-tbdp.vercel.app",
+    featured: true,
+  },
+  {
+    id: "talentlens-ai",
+    title: "TalentLens AI: AI Recruiter & Career Intelligence Platform",
+    tagline:
+      "Resume intelligence & ATS engine performing semantic document evaluation and recruiter simulations.",
+    category: "Full Stack AI",
+    year: "2025",
+    description:
+      "Built a full-stack AI career platform using Next.js, FastAPI, PostgreSQL, and LLMs to parse PDF/DOCX documents, perform ATS match scoring, recruiter simulation, and AI-powered career recommendations.",
+    longDescription:
+      "Benchmarked 500+ resumes across varied multi-column layouts using vector embeddings and Pydantic/Zod validation schemas.",
+    architecture: {
+      title: "Document Parsing & Vector Match Telemetry",
+      steps: [
+        { step: "1. Ingestion & Extraction", detail: "Asynchronous PDF/DOCX parsing into structured chunks." },
+        { step: "2. Vector Embedding", detail: "Dense embeddings matching candidate experience to JD requirements." },
+        { step: "3. LLM Scoring Engine", detail: "FastAPI REST service for qualitative candidate evaluation." },
+        { step: "4. Next.js Dashboard", detail: "ATS match breakdown and interactive feedback UI." },
+      ],
+    },
+    metrics: [
+      "500+ resumes benchmarked in continuous stress testing",
+      "Sub-3 second document parsing & ATS scoring pipeline",
+      "PostgreSQL schema optimized for candidate lookups",
+    ],
+    challenges: ["Parsing non-standard multi-column PDF layouts accurately."],
+    solutions: ["Combined regex chunking with LLM normalization and Zod/Pydantic schemas."],
+    features: [
+      "Instant ATS compatibility percentage meter",
+      "Custom interview question generator",
+      "Actionable resume optimization recommendations",
+      "Interactive recruiter simulation chat",
+    ],
+    technologies: ["Next.js", "Python", "FastAPI", "PostgreSQL", "Vector Search", "LLMs", "Tailwind CSS", "Redis", "Docker"],
+    githubUrl: "https://github.com/srinathdoggala/TalentLens-AI",
+    liveUrl: "https://talentlens.srinathdoggala.tech",
+    featured: true,
+  },
+  {
+    id: "fruit-veg-recognition",
+    title: "AI-Based Produce Recognition System",
+    tagline:
+      "Edge-optimized computer vision system providing sub-200ms item classification and nutritional telemetry.",
+    category: "Computer Vision",
+    year: "2025",
+    description:
+      "Developed an AI-powered computer vision system using MobileNetV2 and Transfer Learning for fruit and vegetable classification integrated with real-time nutritional analysis.",
+    longDescription:
+      "Classifies 30 produce categories with Django REST endpoints and live CalorieNinjas macronutrient lookups.",
+    architecture: {
+      title: "Inference Engine to Nutritional Data Pipeline",
+      steps: [
+        { step: "1. MobileNetV2 Model", detail: "Transfer learning network trained on 30 produce categories." },
+        { step: "2. Django REST API", detail: "Inference gateway receiving image payloads." },
+        { step: "3. CalorieNinjas Integration", detail: "Retrieves live macronutrient breakdowns." },
+        { step: "4. React UI Display", detail: "Macro charts and confidence scores." },
+      ],
+    },
+    metrics: [
+      "30 Produce categories classified",
+      "Sub-200ms model inference runtime",
+      "Real-time CalorieNinjas API synchronization",
+    ],
+    challenges: ["Optimizing deep learning inference for fast web responses."],
+    solutions: ["Applied MobileNetV2 transfer learning, quantization, and augmentation."],
+    features: [
+      "Real-time webcam photo scanner",
+      "Macronutrient & calorie distribution chart",
+      "Top-3 prediction probabilities",
+      "Django REST backend API endpoints",
+    ],
+    technologies: ["Python", "TensorFlow", "MobileNetV2", "Django", "ReactJS", "CalorieNinjas API", "Transfer Learning", "REST APIs"],
+    githubUrl: "https://github.com/srinathdoggala/Fruit-Veg-AI-Classifier",
+    liveUrl: "https://fruit-veg-ai.srinathdoggala.tech",
     featured: true,
   },
 ];

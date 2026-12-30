@@ -62,6 +62,42 @@ const RING_PROJECTS = [
       "Pending open-source PRs hardening path-boundary validation (PR #522) and adversarial agent evals (PR #528).",
     tags: ["Open Source", "Security"],
   },
+  {
+    id: "research-gpt",
+    img: "/projects/researchgpt.webp",
+    alt: "Four orbiting glass prism agents connected to a central crystalline knowledge sphere",
+    title: "ResearchGPT",
+    summary:
+      "Autonomous 4-agent research pipeline with concurrent Tavily retrieval and claim verification.",
+    tags: ["LangChain", "4 Agents"],
+  },
+  {
+    id: "review-gpt",
+    img: "/projects/reviewgpt.webp",
+    alt: "Translucent dark-glass terminal slab scanned by a crimson laser across an AST syntax tree",
+    title: "ReviewGPT",
+    summary:
+      "GitHub repository scanner combining AST static analysis, security audits, and Gemini 2.5 Flash.",
+    tags: ["FastAPI", "Gemini"],
+  },
+  {
+    id: "talentlens-ai",
+    img: "/projects/talentlens.webp",
+    alt: "Layered dark-glass resume sheets illuminated by a crimson vector scanning lens",
+    title: "TalentLens AI",
+    summary:
+      "Full-stack resume intelligence and ATS engine with vector matching and recruiter simulation.",
+    tags: ["Next.js", "PostgreSQL"],
+  },
+  {
+    id: "fruit-veg-recognition",
+    img: "/projects/produce-ai.webp",
+    alt: "Stacked neural feature-map layers framed by computer-vision brackets and macro rings",
+    title: "Produce AI",
+    summary:
+      "Edge-optimized MobileNetV2 computer vision classifier with real-time nutrition telemetry.",
+    tags: ["TensorFlow", "Django"],
+  },
 ];
 
 const CERT_PREVIEWS: Record<string, { img: string; desc: string }> = {
@@ -2027,8 +2063,9 @@ export function ReferencePortfolio() {
               <em>built.</em>
             </h2>
             <p data-build="Text">
-              Agentic RAG, full-stack SaaS, real-time MCP orchestration, C++20
-              systems, and open-source security PRs. Three interactive demos
+              All 9 projects — agentic RAG, full-stack SaaS, MCP orchestration,
+              C++20 systems, OSS security, multi-agent research, code review,
+              ATS intelligence, and computer vision. Three interactive demos
               below.
             </p>
           </div>
@@ -2036,7 +2073,7 @@ export function ReferencePortfolio() {
             className="ring"
             id="ring"
             role="group"
-            aria-label="Five projects in a circle"
+            aria-label="Nine projects in a circle"
             data-build="Projects"
           >
             <canvas id="orbit" aria-hidden="true" />
@@ -2222,6 +2259,128 @@ export function ReferencePortfolio() {
                 >
                   Try the demo
                 </button>
+              </div>
+            </article>
+
+            <article className="tile">
+              <div className="stage">
+                <p>
+                  <b>4</b>autonomous AI agents
+                </p>
+              </div>
+              <h3>ResearchGPT</h3>
+              <p>
+                Multi-agent research platform with Planner, Researcher,
+                Verifier, and Writer agents executing concurrent Tavily
+                retrieval and claim checks.
+              </p>
+              <ul className="tags">
+                <li>LangChain</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div className="row">
+                <a
+                  className="btn line"
+                  href="https://github.com/srinathdoggala/ResearchGPT"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <article className="tile">
+              <div className="stage">
+                <p>
+                  <b>5</b>security &amp; quality vectors
+                </p>
+              </div>
+              <h3>ReviewGPT</h3>
+              <p>
+                GitHub repository scanner combining deterministic AST checks for
+                SQLi, XSS, and secrets with Google Gemini 2.5 Flash refactoring.
+              </p>
+              <ul className="tags">
+                <li>Python AST</li>
+                <li>Gemini 2.5</li>
+                <li>Vercel</li>
+              </ul>
+              <div className="row">
+                <a
+                  className="btn line"
+                  href="https://ai-code-review-platform-tbdp.vercel.app"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Live Demo
+                </a>
+                <a
+                  className="btn line"
+                  href="https://github.com/srinathdoggala-tech/AI-Code-Review-Platform"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <article className="tile">
+              <div className="stage">
+                <p>
+                  <b>500+</b>resumes benchmarked
+                </p>
+              </div>
+              <h3>TalentLens AI</h3>
+              <p>
+                Full-stack resume intelligence and ATS engine with PDF/DOCX
+                parsing, dense vector matching, and recruiter simulation.
+              </p>
+              <ul className="tags">
+                <li>Next.js</li>
+                <li>Vector Search</li>
+                <li>Redis</li>
+              </ul>
+              <div className="row">
+                <a
+                  className="btn line"
+                  href="https://github.com/srinathdoggala/TalentLens-AI"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <article className="tile">
+              <div className="stage">
+                <p>
+                  <b>&lt;200</b>ms model inference
+                </p>
+              </div>
+              <h3>Produce AI</h3>
+              <p>
+                MobileNetV2 transfer-learning computer vision classifier across
+                30 produce categories paired with live CalorieNinjas nutrition
+                telemetry.
+              </p>
+              <ul className="tags">
+                <li>TensorFlow</li>
+                <li>MobileNetV2</li>
+                <li>Django</li>
+              </ul>
+              <div className="row">
+                <a
+                  className="btn line"
+                  href="https://github.com/srinathdoggala/Fruit-Veg-AI-Classifier"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  GitHub
+                </a>
               </div>
             </article>
           </div>
